@@ -169,11 +169,11 @@
       "version": "1.2.1-r0"
     },
     {
-      "bom-ref": "pkg:apk/alpine/busybox-binsh@1.37.0-r31?distro=3.24.4",
+      "bom-ref": "pkg:apk/alpine/busybox-binsh@1.37.0-r32?distro=3.24.4",
       "hashes": [
         {
           "alg": "SHA-1",
-          "content": "5cbd14acc6f1804c5bac6c77dc2c492f010b0fc7"
+          "content": "be22c7f7f0a57cede8119c81136fb00a11ed17a3"
         }
       ],
       "licenses": [
@@ -184,19 +184,19 @@
         }
       ],
       "name": "busybox-binsh",
-      "purl": "pkg:apk/alpine/busybox-binsh@1.37.0-r31?distro=3.24.4",
+      "purl": "pkg:apk/alpine/busybox-binsh@1.37.0-r32?distro=3.24.4",
       "supplier": {
         "name": "Sören Tempel <soeren+alpine@soeren-tempel.net>"
       },
       "type": "library",
-      "version": "1.37.0-r31"
+      "version": "1.37.0-r32"
     },
     {
-      "bom-ref": "pkg:apk/alpine/busybox@1.37.0-r31?distro=3.24.4",
+      "bom-ref": "pkg:apk/alpine/busybox@1.37.0-r32?distro=3.24.4",
       "hashes": [
         {
           "alg": "SHA-1",
-          "content": "b5405ebc02f7dd8be95b6265c54b243d5456ab8f"
+          "content": "29af674e98e874364db70732c766e279cc2aecbc"
         }
       ],
       "licenses": [
@@ -207,12 +207,12 @@
         }
       ],
       "name": "busybox",
-      "purl": "pkg:apk/alpine/busybox@1.37.0-r31?distro=3.24.4",
+      "purl": "pkg:apk/alpine/busybox@1.37.0-r32?distro=3.24.4",
       "supplier": {
         "name": "Sören Tempel <soeren+alpine@soeren-tempel.net>"
       },
       "type": "library",
-      "version": "1.37.0-r31"
+      "version": "1.37.0-r32"
     },
     {
       "bom-ref": "pkg:apk/alpine/c-ares@1.34.9-r0?distro=3.24.4",
@@ -516,11 +516,11 @@
       "version": "1.0.8-r6"
     },
     {
-      "bom-ref": "pkg:apk/alpine/libcrypto3@3.5.9-r1?distro=3.24.4",
+      "bom-ref": "pkg:apk/alpine/libcrypto3@3.5.10-r0?distro=3.24.4",
       "hashes": [
         {
           "alg": "SHA-1",
-          "content": "234e60c764bdb131e0efbfc0f96b996825a21c9a"
+          "content": "d83228b73d414705c7bf3b97ff4b2611211b69dc"
         }
       ],
       "licenses": [
@@ -531,12 +531,12 @@
         }
       ],
       "name": "libcrypto3",
-      "purl": "pkg:apk/alpine/libcrypto3@3.5.9-r1?distro=3.24.4",
+      "purl": "pkg:apk/alpine/libcrypto3@3.5.10-r0?distro=3.24.4",
       "supplier": {
         "name": "Natanael Copa <ncopa@alpinelinux.org>"
       },
       "type": "library",
-      "version": "3.5.9-r1"
+      "version": "3.5.10-r0"
     },
     {
       "bom-ref": "pkg:apk/alpine/libcurl@8.23.0-r0?distro=3.24.4",
@@ -952,11 +952,11 @@
       "version": "1.2.6-r0"
     },
     {
-      "bom-ref": "pkg:apk/alpine/libssl3@3.5.9-r1?distro=3.24.4",
+      "bom-ref": "pkg:apk/alpine/libssl3@3.5.10-r0?distro=3.24.4",
       "hashes": [
         {
           "alg": "SHA-1",
-          "content": "96248cc7b8903016f317ab3786fc7592c283a05c"
+          "content": "20514c8dbf0dc37e70f42e6ecfb376b699e5f7bd"
         }
       ],
       "licenses": [
@@ -967,12 +967,12 @@
         }
       ],
       "name": "libssl3",
-      "purl": "pkg:apk/alpine/libssl3@3.5.9-r1?distro=3.24.4",
+      "purl": "pkg:apk/alpine/libssl3@3.5.10-r0?distro=3.24.4",
       "supplier": {
         "name": "Natanael Copa <ncopa@alpinelinux.org>"
       },
       "type": "library",
-      "version": "3.5.9-r1"
+      "version": "3.5.10-r0"
     },
     {
       "bom-ref": "pkg:apk/alpine/libstdc%2B%2B@15.2.0-r5?distro=3.24.4",
@@ -1653,11 +1653,11 @@
       "version": "1.3.9-r1"
     },
     {
-      "bom-ref": "pkg:apk/alpine/ssl_client@1.37.0-r31?distro=3.24.4",
+      "bom-ref": "pkg:apk/alpine/ssl_client@1.37.0-r32?distro=3.24.4",
       "hashes": [
         {
           "alg": "SHA-1",
-          "content": "c220f4a5125a313af733e98def94132bb1e9d40d"
+          "content": "16e763e3dbf295a5a7046c1e1610f4657744b016"
         }
       ],
       "licenses": [
@@ -1668,12 +1668,12 @@
         }
       ],
       "name": "ssl_client",
-      "purl": "pkg:apk/alpine/ssl_client@1.37.0-r31?distro=3.24.4",
+      "purl": "pkg:apk/alpine/ssl_client@1.37.0-r32?distro=3.24.4",
       "supplier": {
         "name": "Sören Tempel <soeren+alpine@soeren-tempel.net>"
       },
       "type": "library",
-      "version": "1.37.0-r31"
+      "version": "1.37.0-r32"
     },
     {
       "bom-ref": "pkg:apk/alpine/tiff@4.7.2-r0?distro=3.24.4",
@@ -1722,11 +1722,11 @@
       "version": "2026f-r0"
     },
     {
-      "bom-ref": "pkg:apk/alpine/xz-libs@5.8.4-r0?distro=3.24.4",
+      "bom-ref": "pkg:apk/alpine/xz-libs@5.8.5-r0?distro=3.24.4",
       "hashes": [
         {
           "alg": "SHA-1",
-          "content": "8501065b1862821630174c663b45974462c296e1"
+          "content": "6ed2d7756078e89c67006a596e56fcc1d0a7c0e8"
         }
       ],
       "licenses": [
@@ -1752,12 +1752,12 @@
         }
       ],
       "name": "xz-libs",
-      "purl": "pkg:apk/alpine/xz-libs@5.8.4-r0?distro=3.24.4",
+      "purl": "pkg:apk/alpine/xz-libs@5.8.5-r0?distro=3.24.4",
       "supplier": {
         "name": "Natanael Copa <ncopa@alpinelinux.org>"
       },
       "type": "library",
-      "version": "5.8.4-r0"
+      "version": "5.8.5-r0"
     },
     {
       "bom-ref": "pkg:apk/alpine/zlib@1.4-r0?distro=3.24.4",

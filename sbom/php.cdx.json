@@ -1790,7 +1790,7 @@
       "version": "72.1-3+deb12u1"
     },
     {
-      "bom-ref": "pkg:deb/debian/imagemagick-6-common@6.9.11.60%2Bdfsg-1.6%2Bdeb12u15?distro=debian-12.15&epoch=8",
+      "bom-ref": "pkg:deb/debian/imagemagick-6-common@6.9.11.60%2Bdfsg-1.6%2Bdeb12u16?distro=debian-12.15&epoch=8",
       "licenses": [
         {
           "license": {
@@ -1919,15 +1919,15 @@
         }
       ],
       "name": "imagemagick-6-common",
-      "purl": "pkg:deb/debian/imagemagick-6-common@6.9.11.60%2Bdfsg-1.6%2Bdeb12u15?distro=debian-12.15&epoch=8",
+      "purl": "pkg:deb/debian/imagemagick-6-common@6.9.11.60%2Bdfsg-1.6%2Bdeb12u16?distro=debian-12.15&epoch=8",
       "supplier": {
         "name": "ImageMagick Packaging Team <pkg-gmagick-im-team@lists.alioth.debian.org>"
       },
       "type": "library",
-      "version": "8:6.9.11.60+dfsg-1.6+deb12u15"
+      "version": "8:6.9.11.60+dfsg-1.6+deb12u16"
     },
     {
-      "bom-ref": "pkg:deb/debian/imagemagick-6.q16@6.9.11.60%2Bdfsg-1.6%2Bdeb12u15?distro=debian-12.15&epoch=8",
+      "bom-ref": "pkg:deb/debian/imagemagick-6.q16@6.9.11.60%2Bdfsg-1.6%2Bdeb12u16?distro=debian-12.15&epoch=8",
       "licenses": [
         {
           "license": {
@@ -2056,15 +2056,15 @@
         }
       ],
       "name": "imagemagick-6.q16",
-      "purl": "pkg:deb/debian/imagemagick-6.q16@6.9.11.60%2Bdfsg-1.6%2Bdeb12u15?distro=debian-12.15&epoch=8",
+      "purl": "pkg:deb/debian/imagemagick-6.q16@6.9.11.60%2Bdfsg-1.6%2Bdeb12u16?distro=debian-12.15&epoch=8",
       "supplier": {
         "name": "ImageMagick Packaging Team <pkg-gmagick-im-team@lists.alioth.debian.org>"
       },
       "type": "library",
-      "version": "8:6.9.11.60+dfsg-1.6+deb12u15"
+      "version": "8:6.9.11.60+dfsg-1.6+deb12u16"
     },
     {
-      "bom-ref": "pkg:deb/debian/imagemagick@6.9.11.60%2Bdfsg-1.6%2Bdeb12u15?distro=debian-12.15&epoch=8",
+      "bom-ref": "pkg:deb/debian/imagemagick@6.9.11.60%2Bdfsg-1.6%2Bdeb12u16?distro=debian-12.15&epoch=8",
       "licenses": [
         {
           "license": {
@@ -2193,12 +2193,12 @@
         }
       ],
       "name": "imagemagick",
-      "purl": "pkg:deb/debian/imagemagick@6.9.11.60%2Bdfsg-1.6%2Bdeb12u15?distro=debian-12.15&epoch=8",
+      "purl": "pkg:deb/debian/imagemagick@6.9.11.60%2Bdfsg-1.6%2Bdeb12u16?distro=debian-12.15&epoch=8",
       "supplier": {
         "name": "ImageMagick Packaging Team <pkg-gmagick-im-team@lists.alioth.debian.org>"
       },
       "type": "library",
-      "version": "8:6.9.11.60+dfsg-1.6+deb12u15"
+      "version": "8:6.9.11.60+dfsg-1.6+deb12u16"
     },
     {
       "bom-ref": "pkg:deb/debian/init-system-helpers@1.65.2%2Bdeb12u1?distro=debian-12.15",
@@ -3101,7 +3101,7 @@
       "version": "2.40-2"
     },
     {
-      "bom-ref": "pkg:deb/debian/libcups2@2.4.2-3%2Bdeb12u10?distro=debian-12.15",
+      "bom-ref": "pkg:deb/debian/libcups2@2.4.2-3%2Bdeb12u11?distro=debian-12.15",
       "licenses": [
         {
           "license": {
@@ -3130,12 +3130,12 @@
         }
       ],
       "name": "libcups2",
-      "purl": "pkg:deb/debian/libcups2@2.4.2-3%2Bdeb12u10?distro=debian-12.15",
+      "purl": "pkg:deb/debian/libcups2@2.4.2-3%2Bdeb12u11?distro=debian-12.15",
       "supplier": {
         "name": "Debian Printing Team <debian-printing@lists.debian.org>"
       },
       "type": "library",
-      "version": "2.4.2-3+deb12u10"
+      "version": "2.4.2-3+deb12u11"
     },
     {
       "bom-ref": "pkg:deb/debian/libcurl3-gnutls@7.88.1-10%2Bdeb12u15?distro=debian-12.15",
@@ -4960,7 +4960,7 @@
       "version": "1.20.1-2+deb12u5"
     },
     {
-      "bom-ref": "pkg:deb/debian/libheif1@1.15.1-1%2Bdeb12u1?distro=debian-12.15",
+      "bom-ref": "pkg:deb/debian/libheif1@1.15.1-1%2Bdeb12u3?distro=debian-12.15",
       "licenses": [
         {
           "license": {
@@ -5004,12 +5004,12 @@
         }
       ],
       "name": "libheif1",
-      "purl": "pkg:deb/debian/libheif1@1.15.1-1%2Bdeb12u1?distro=debian-12.15",
+      "purl": "pkg:deb/debian/libheif1@1.15.1-1%2Bdeb12u3?distro=debian-12.15",
       "supplier": {
         "name": "Debian Multimedia Maintainers <debian-multimedia@lists.debian.org>"
       },
       "type": "library",
-      "version": "1.15.1-1+deb12u1"
+      "version": "1.15.1-1+deb12u3"
     },
     {
       "bom-ref": "pkg:deb/debian/libhogweed6@3.8.1-2?distro=debian-12.15",
@@ -6054,7 +6054,7 @@
       "version": "1:5.44-3"
     },
     {
-      "bom-ref": "pkg:deb/debian/libmagickcore-6.q16-6@6.9.11.60%2Bdfsg-1.6%2Bdeb12u15?distro=debian-12.15&epoch=8",
+      "bom-ref": "pkg:deb/debian/libmagickcore-6.q16-6@6.9.11.60%2Bdfsg-1.6%2Bdeb12u16?distro=debian-12.15&epoch=8",
       "licenses": [
         {
           "license": {
@@ -6183,15 +6183,15 @@
         }
       ],
       "name": "libmagickcore-6.q16-6",
-      "purl": "pkg:deb/debian/libmagickcore-6.q16-6@6.9.11.60%2Bdfsg-1.6%2Bdeb12u15?distro=debian-12.15&epoch=8",
+      "purl": "pkg:deb/debian/libmagickcore-6.q16-6@6.9.11.60%2Bdfsg-1.6%2Bdeb12u16?distro=debian-12.15&epoch=8",
       "supplier": {
         "name": "ImageMagick Packaging Team <pkg-gmagick-im-team@lists.alioth.debian.org>"
       },
       "type": "library",
-      "version": "8:6.9.11.60+dfsg-1.6+deb12u15"
+      "version": "8:6.9.11.60+dfsg-1.6+deb12u16"
     },
     {
-      "bom-ref": "pkg:deb/debian/libmagickwand-6.q16-6@6.9.11.60%2Bdfsg-1.6%2Bdeb12u15?distro=debian-12.15&epoch=8",
+      "bom-ref": "pkg:deb/debian/libmagickwand-6.q16-6@6.9.11.60%2Bdfsg-1.6%2Bdeb12u16?distro=debian-12.15&epoch=8",
       "licenses": [
         {
           "license": {
@@ -6320,12 +6320,12 @@
         }
       ],
       "name": "libmagickwand-6.q16-6",
-      "purl": "pkg:deb/debian/libmagickwand-6.q16-6@6.9.11.60%2Bdfsg-1.6%2Bdeb12u15?distro=debian-12.15&epoch=8",
+      "purl": "pkg:deb/debian/libmagickwand-6.q16-6@6.9.11.60%2Bdfsg-1.6%2Bdeb12u16?distro=debian-12.15&epoch=8",
       "supplier": {
         "name": "ImageMagick Packaging Team <pkg-gmagick-im-team@lists.alioth.debian.org>"
       },
       "type": "library",
-      "version": "8:6.9.11.60+dfsg-1.6+deb12u15"
+      "version": "8:6.9.11.60+dfsg-1.6+deb12u16"
     },
     {
       "bom-ref": "pkg:deb/debian/libmariadb3@10.11.19-0%2Bdeb12u1?distro=debian-12.15&epoch=1",
@@ -8484,7 +8484,7 @@
       "version": "4.19.0-2+deb12u1"
     },
     {
-      "bom-ref": "pkg:deb/debian/libtiff6@4.5.0-6%2Bdeb12u4?distro=debian-12.15",
+      "bom-ref": "pkg:deb/debian/libtiff6@4.5.0-6%2Bdeb12u5?distro=debian-12.15",
       "licenses": [
         {
           "license": {
@@ -8493,12 +8493,12 @@
         }
       ],
       "name": "libtiff6",
-      "purl": "pkg:deb/debian/libtiff6@4.5.0-6%2Bdeb12u4?distro=debian-12.15",
+      "purl": "pkg:deb/debian/libtiff6@4.5.0-6%2Bdeb12u5?distro=debian-12.15",
       "supplier": {
         "name": "Laszlo Boszormenyi (GCS) <gcs@debian.org>"
       },
       "type": "library",
-      "version": "4.5.0-6+deb12u4"
+      "version": "4.5.0-6+deb12u5"
     },
     {
       "bom-ref": "pkg:deb/debian/libtinfo6@6.4-4?distro=debian-12.15",
